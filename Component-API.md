@@ -1,5 +1,5 @@
-pl-tree（无限极分类）参数如下：
-      Attributes（属性）
+`pl-tree（无限极分类）参数如下：
+      Attributes（属性）``
            * datas： tree树形数据 datas基本数据结构查看： props配置选项
            * props: 配置选项，具体看props配置列表
            * node-key: 每个树节点用来作为唯一标识的属性，整棵树应该是唯一的String,（必须配置）
@@ -49,3 +49,4 @@ pl-tree（无限极分类）参数如下：
            @append-click: 节点添加按钮的点击回调
            @delete-click: 节点删除按钮的点击回调
            @amend-click: 节点修改按钮的点击回调
+`
