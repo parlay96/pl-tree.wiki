@@ -42,8 +42,8 @@
        this.$refs.tree.filter(val)  -->调用封装树的过滤方法进行过滤数据 val为输入
        框的值
 
-       this.$refs.tree.setChecked(9, true) --> 9为当前节点对象的node-key值, true
-       选中状态|| false 不选中 --> 调用封装树的设置某个节点的勾选状态方法 （ 通过
+       this.$refs.tree.setChecked(9, true) --> 调用封装树的设置某个节点的勾选状态方法
+       9为当前节点对象的node-key值, true 选中状态|| false 不选中 --> （ 通过
        setChecked 设置目前勾选的节点，使用此方法必须设置 node-key 属性）
 
        this.$refs.tree.renders() --> 强制重新渲染组件方法 (当主动修改值或者
