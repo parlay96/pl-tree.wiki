@@ -63,3 +63,16 @@
                    value: '' // 要修改节点名称的值
                    id: '' // 参数为要修改节点的id
                  }
+
+# Events（事件）
+      @check-change： 选中项的回调
+
+      @node-click: 节点被点击时的回调
+
+      @check-codes-click: 节点被选中的回调
+
+      @append-click: 节点添加按钮的点击回调
+
+      @delete-click: 节点删除按钮的点击回调
+
+      @amend-click: 节点修改按钮的点击回调
