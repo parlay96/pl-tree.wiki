@@ -33,11 +33,11 @@
         disabled: 指定节点选择框是否禁用为节点对象的某个属性值-boolean
 
 # methods（方法）
-       this.$refs.tree.getChecked()  --> 获取当前被勾选的节点 （若节点可被选择（即 show-checkbox 为 true），则返回目前被选中的节 
-       点所组成的数组）
+       this.$refs.tree.getChecked()  --> 获取当前被勾选的节点 （若节点可被选择（即 show-checkbox 为 true），
+       则返回目前被选中的节 点所组成的数组）
 
-       this.$refs.tree.resetChecked() --> 清除当前被勾选的节点 （若节点可被选择（即 show-checkbox 为 true），则清除当前被勾选的 
-       节点）
+       this.$refs.tree.resetChecked() --> 清除当前被勾选的节点 （若节点可被选择（即 show-checkbox 为 true），
+       则清除当前被勾选的 节点）
 
        this.$refs.tree.filter(val)  -->调用封装树的过滤方法进行过滤数据   val为输入框的值
 
