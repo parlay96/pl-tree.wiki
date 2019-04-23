@@ -23,6 +23,15 @@
 
         lable-font-size="0.98rem" // 树节点lable字体大小 // 默认 1.2rem
 
+# pl-tree-item-node （属性）
+        disabled: 指定节点选择框是否禁用  节点属性值必须为props配置里面disabled属性的值 否则无效
+
+        nodeShowAdd: 指定节点是否显示可添加节点按钮-boolean true不显示， 其他值都为显示
+
+        nodeShowDelete: 指定节点是否显示可删除节点按钮-boolean true不显示， 其他值都为显示
+
+        nodeShowAmend: 指定节点是否显示可修改节点按钮-boolean true不显示， 其他值均为显示
+
 # props配置
         { lable: 'lable',children: 'children', disabled: boolean  } // 默认值
 
@@ -30,7 +39,7 @@
 
         children: 指定子树为节点对象的某个属性值-string
 
-        disabled: 指定节点选择框是否禁用为节点对象的某个属性值-boolean
+        disabled: 指定节点选择框是否禁用为节点对象的某个属性值-boolean 默认值为 true
 
 # methods（方法）
        this.$refs.tree.getChecked()  --> 获取当前被勾选的节点 （若节点可被选择
@@ -48,7 +57,7 @@
 
        this.$refs.tree.renders() --> 强制重新渲染组件方法 (当主动修改值或者
        其他非响应属性时需要调用该方法)
-           
+
        this.$refs.tree.addNode(params) --> 添加节点方法
           参数: params = {
                     lable: '' // 属性名必须跟props的lable属性名  保持一致
@@ -57,7 +66,7 @@
              }
 
        this.$refs.tree.deleteNode(id) --> 删除节点方法, 参数为要删除节点的id
-     
+
        this.$refs.tree.amendNode(params) --> 修改节点名称
            参数: params = {
                    value: '' // 要修改节点名称的值
